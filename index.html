@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AgriPy | Data • Insight • Growth</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+  <header class="site-header">
+    <nav class="nav">
+      <a class="brand" href="#home">
+        <img src="assets/logo.png" alt="AgriPy Logo">
+      </a>
+
+      <div class="nav-links">
+        <a href="#services">Services</a>
+        <a href="#topics">Topics</a>
+        <a href="#contact">Contact</a>
+      </div>
+
+      <a class="btn small" href="#contact">Book Training</a>
+    </nav>
+  </header>
+
+  <main id="home">
+
+    <section class="hero">
+      <div class="hero-text">
+        <span class="eyebrow">Data • Insight • Growth</span>
+
+        <h1>Smart learning for agriculture, data science, and AI.</h1>
+
+        <p>
+          AgriPy provides beginner-friendly and practical training on machine learning,
+          algorithms, regression, and mobile application detection.
+        </p>
+
+        <div class="hero-actions">
+          <a class="btn" href="#topics">Explore Topics</a>
+          <a class="btn secondary" href="#services">Our Services</a>
+        </div>
+      </div>
+
+      <div class="hero-card">
+        <img src="assets/logo.png" alt="AgriPy logo showcase">
+      </div>
+    </section>
+
+    <section id="services" class="section">
+      <div class="section-title">
+        <span class="eyebrow">What we offer</span>
+        <h2>Our Services</h2>
+        <p>
+          Training and learning support designed for students, researchers,
+          and agriculture-tech innovators.
+        </p>
+      </div>
+
+      <div class="service-grid">
+        <article class="service-card">
+          <div class="icon">📊</div>
+          <h3>Data Analysis Training</h3>
+          <p>
+            Learn how to understand datasets, interpret patterns, and create useful insights
+            for decision-making.
+          </p>
+        </article>
+
+        <article class="service-card">
+          <div class="icon">🤖</div>
+          <h3>Machine Learning Workshops</h3>
+          <p>
+            Hands-on lessons on model building, classification, regression,
+            and evaluation techniques.
+          </p>
+        </article>
+
+        <article class="service-card">
+          <div class="icon">📱</div>
+          <h3>Mobile Application Development</h3>
+          <p>
+            Explore intelligent mobile application detection concepts for safety,
+            automation, and smarter systems.
+          </p>
+        </article>
+
+        <article class="service-card">
+          <div class="icon">🌱</div>
+          <h3>Agri-Tech Learning</h3>
+          <p>
+            Apply AI and data science concepts to smart agriculture, crop monitoring,
+            and productivity improvement.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <section id="topics" class="section topics-section">
+
+      <div class="section-title">
+        <span class="eyebrow">Learning Modules</span>
+        <h2>Topics We Teach</h2>
+        <p>Click any poster to flip and learn more about the topic.</p>
+      </div>
+
+      <div class="topic-grid">
+
+        <article class="topic-card" onclick="this.classList.toggle('active')">
+          <div class="topic-card-inner">
+
+            <div class="topic-front">
+              <img src="assets/machine-learning.png" alt="Machine Learning">
+            </div>
+
+            <div class="topic-back">
+              <h3>Machine Learning</h3>
+              <p>
+                Learn how computers use data to identify patterns, make predictions,
+                and improve decision-making without explicit programming.
+              </p>
+            </div>
+
+          </div>
+        </article>
+
+        <article class="topic-card" onclick="this.classList.toggle('active')">
+          <div class="topic-card-inner">
+
+            <div class="topic-front">
+              <img src="assets/mobile-application-detection.png" alt="Mobile Application Detection">
+            </div>
+
+            <div class="topic-back">
+              <h3>Mobile Application Detection</h3>
+              <p>
+                Understand real-time application monitoring, malware detection,
+                behavior analysis, and automated protection systems for mobile devices.
+              </p>
+            </div>
+
+          </div>
+        </article>
+
+        <article class="topic-card" onclick="this.classList.toggle('active')">
+          <div class="topic-card-inner">
+
+            <div class="topic-front">
+              <img src="assets/algorithms.png" alt="Algorithms">
+            </div>
+
+            <div class="topic-back">
+              <h3>Algorithms</h3>
+              <p>
+                Explore step-by-step procedures used to solve problems,
+                process information efficiently, and build intelligent systems.
+              </p>
+            </div>
+
+          </div>
+        </article>
+
+        <article class="topic-card" onclick="this.classList.toggle('active')">
+          <div class="topic-card-inner">
+
+            <div class="topic-front">
+              <img src="assets/regression.png" alt="Regression">
+            </div>
+
+            <div class="topic-back">
+              <h3>Regression Analysis</h3>
+              <p>
+                Discover how regression models predict outcomes, identify trends,
+                and analyze relationships between variables.
+              </p>
+            </div>
+
+          </div>
+        </article>
+
+    <section class="cta">
+      <h2>Build better data skills with AgriPy.</h2>
+      <p>
+        Perfect for training programs, student workshops, research groups,
+        and technology demonstrations.
+      </p>
+      <a class="btn" href="#contact">Start a Session</a>
+    </section>
+    </div>
+
+    <section id="contact" class="section contact">
+      <div>
+        <span class="eyebrow">Get in touch</span>
+        <h2>Contact AgriPy</h2>
+        <p>
+          Send us a message for training schedules, topic requests,
+          or collaboration opportunities.
+        </p>
+      </div>
+
+      <form>
+        <input type="text" placeholder="Your name" required>
+        <input type="email" placeholder="Email address" required>
+
+        <select required>
+          <option value="">Select topic of interest</option>
+          <option>Machine Learning</option>
+          <option>Mobile Application Detection</option>
+          <option>Algorithms</option>
+          <option>Regression</option>
+          <option>Confusion Matrix</option>
+        </select>
+
+        <textarea placeholder="Message" rows="5"></textarea>
+
+        <button class="btn" type="submit">Send Message</button>
+      </form>
+    </section>
+
+  </main>
+
+  <footer>
+    <img src="assets/logo3.png" alt="AgriPy Logo">
+    <p>© 2026 AgriPy. Data • Insight • Growth.</p>
+  </footer>
+
+</body>
+</html>
